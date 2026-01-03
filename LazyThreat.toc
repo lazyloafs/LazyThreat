@@ -1,0 +1,24 @@
+## Interface: 11506
+## Title: |cff00ff00LazyThreat|r
+## Notes: Displays threat on unit frames with nameplate numbering.
+## Author: LazyLoafs
+## Version: 1.0
+## SavedVariables: QOL_OPTIONS
+
+# Core Library (must load first)
+lib\localization\lazythreat-language.lua
+lib\lazythreat-compatibility.lua
+lib\lazythreat-string.lua
+lib\lazythreat-math.lua
+lib\lazythreat-misc.lua
+lib\lazythreat-api-shared.lua
+lib\lazythreat-ui-options.lua
+lib\lazythreat-ui-modern.lua
+lib\lazythreat-core.lua
+
+# Main Addon Files
+lazythreat-misc.lua
+lazythreat-options.lua
+lazythreat-ui.lua
+lazythreat-ui-frame.lua
+lazythreat.lua
